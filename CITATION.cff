@@ -5,8 +5,11 @@ type: software
 authors:
   - family-names: Biswas
     given-names: Niloy
+    affiliation: "Urban and Rural Planning Discipline, Khulna University, Khulna 9208, Bangladesh"
+    email: niloyurp48@gmail.com
   - family-names: Islam
     given-names: Kazi Saiful
+    affiliation: "Urban and Rural Planning Discipline, Khulna University, Khulna 9208, Bangladesh"
 license: MIT
 version: "1.0.0"
 date-released: "2026-11-29"
@@ -23,8 +26,10 @@ preferred-citation:
   authors:
     - family-names: Biswas
       given-names: Niloy
+      affiliation: "Urban and Rural Planning Discipline, Khulna University, Khulna 9208, Bangladesh"
     - family-names: Islam
       given-names: Kazi Saiful
+      affiliation: "Urban and Rural Planning Discipline, Khulna University, Khulna 9208, Bangladesh"
   journal: "Habitat International"
   status: submitted
   # doi: "10.xxxx/xxxxx"  (add on publication)

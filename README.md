@@ -107,7 +107,9 @@ tenants' intention to move in Khulna, Bangladesh. Habitat International. [DOI to
 
 ## Contact
 
-[Corresponding author name and e-mail to be added]
+Niloy Biswas (corresponding author), Urban and Rural Planning Discipline, Khulna University, Khulna 9208, Bangladesh. E-mail: niloyurp48@gmail.com
+
+Kazi Saiful Islam, Urban and Rural Planning Discipline, Khulna University, Khulna 9208, Bangladesh.
 
 ## Figures
 
