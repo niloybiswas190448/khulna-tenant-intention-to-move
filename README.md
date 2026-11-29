@@ -79,11 +79,10 @@ Ward number and all coded answers used in the analysis are retained. The rows of
    | `extra3.py` | Cluster-robust rows S11 and S12 | `outputs/extra3.json` |
    | `extra.py`, `extra2.py`, `extra4.py` | Table rows S3, S7, S8; road item and drainage/waste entered separately; Brier score and standardised probabilities | (prints) |
    | `figs.py`, `fig6.py` | Statistical figures | `figures/` |
-   | `frameworks.py` | Framework and workflow diagrams, with editable draw.io files | `figures/`, `figures/drawio/` |
 
    The wild cluster bootstrap makes `reanalysis.py` the slowest step. Each script can also be run on its own, for example `python code/sens.py`.
 
-Supporting modules: `core.py` (variable construction, cumulative-logit likelihood, CR1 cluster-robust covariance), `infer.py` (wild cluster score bootstrap and jackknife), `paths.py` (repository paths), `pubstyle.py` and `drawio_engine.py` (figure styling).
+Supporting modules: `core.py` (variable construction, cumulative-logit likelihood, CR1 cluster-robust covariance), `infer.py` (wild cluster score bootstrap and jackknife), `paths.py` (repository paths), `pubstyle.py` (chart styling). Framework figures are authored directly in draw.io (`figures/*.drawio`).
 
 ## Outputs
 

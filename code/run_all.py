@@ -13,9 +13,8 @@ STEPS = [
     ('extra.py',       'Table 5 rows S3, S7, S8; drainage+waste-only service score (printed)'),
     ('extra2.py',      'road item and drainage/waste entered separately (printed)'),
     ('extra4.py',      'Brier score and marginal-standardised probabilities (printed)'),
-    ('figs.py',        'statistical figures -> figures/'),
-    ('fig6.py',        'Figure 6 forest plot -> figures/'),
-    ('frameworks.py',  'framework/workflow diagrams -> figures/ and figures/drawio/'),
+    ('figs.py',        'statistical figures -> figures/generated/'),
+    ('fig6.py',        'Figure 6 forest plot -> figures/generated/'),
 ]
 if '--quick' in sys.argv: STEPS = STEPS[:1]
 for script, what in STEPS:
