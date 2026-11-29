@@ -1,0 +1,57 @@
+variable,original_value,cleaned_value,reason,rule_applied,n_records_affected
+distance_cbd,not applicable,Not Applicable,Capitalization standardized ('not applicable' -> 'Not Applicable'),format fix,22
+distance_employment,not applicable,Not Applicable,Capitalization standardized ('not applicable' -> 'Not Applicable'),format fix,62
+distance_tubewell_water,not applicable,Not Applicable,Capitalization standardized ('not applicable' -> 'Not Applicable'),format fix,140
+electricity_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,86
+electricity_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,7
+electricity_quality,Very poor,Very Poor,Capitalization standardized,spelling/format fix,4
+elevator_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,688
+elevator_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,6
+floor_material,Concreet / Brick,Concrete / Brick,Spelling correction (Concreet->Concrete) / trailing underscore removed,spelling fix,693
+floor_material,Tin / metal_,Tin / Metal,Spelling correction (Concreet->Concrete) / trailing underscore removed,spelling fix,9
+internet_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,155
+internet_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,65
+internet_quality,Very poor,Very Poor,Capitalization standardized,spelling/format fix,2
+parking_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,467
+parking_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,22
+parking_quality,Very poor,Very Poor,Capitalization standardized,spelling/format fix,10
+profession_head,Self employed/ business,Self-employed / Business,Standardized profession-category wording/spelling per questionnaire,categorical standardization,201
+profession_head,Non-govt / Semi-Govt. emp.,Non-government / Semi-government Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,158
+profession_head,Govt. Emp.,Government Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,128
+profession_head,Day labour/seasonal employee,Day Labour / Seasonal Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,117
+profession_head,Informal/small business,Informal / Small Business,Standardized profession-category wording/spelling per questionnaire,categorical standardization,82
+profession_member2,Non-govt / Semi-Govt. emp.,Non-government / Semi-government Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,52
+profession_member2,Self employed/ business,Self-employed / Business,Standardized profession-category wording/spelling per questionnaire,categorical standardization,39
+profession_member2,Day labour/seasonal employee,Day Labour / Seasonal Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,30
+profession_member2,Govt. Emp.,Government Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,30
+profession_member2,Informal/small business,Informal / Small Business,Standardized profession-category wording/spelling per questionnaire,categorical standardization,28
+profession_member3,Informal/small business,Informal / Small Business,Standardized profession-category wording/spelling per questionnaire,categorical standardization,10
+profession_member3,Non-govt / Semi-Govt. emp.,Non-government / Semi-government Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,9
+profession_member3,Self employed/ business,Self-employed / Business,Standardized profession-category wording/spelling per questionnaire,categorical standardization,6
+profession_member3,Day labour/seasonal employee,Day Labour / Seasonal Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,5
+profession_member3,Govt. Emp.,Government Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,2
+profession_member4,Govt. Emp.,Government Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,1
+profession_member4,Informal/small business,Informal / Small Business,Standardized profession-category wording/spelling per questionnaire,categorical standardization,1
+profession_member4,Non-govt / Semi-Govt. emp.,Non-government / Semi-government Employee,Standardized profession-category wording/spelling per questionnaire,categorical standardization,1
+profession_member4,Self employed/ business,Self-employed / Business,Standardized profession-category wording/spelling per questionnaire,categorical standardization,1
+rent_satisfaction,Satistied,Satisfied,Spelling correction / capitalization standardization,spelling fix,259
+rent_satisfaction,Severely dissatisfied,Severely Dissatisfied,Spelling correction / capitalization standardization,spelling fix,2
+roof_material,Concreet / Brick,Concrete / Brick,Spelling correction (Concreet->Concrete) / trailing underscore removed,spelling fix,537
+roof_material,Tin / metal_,Tin / Metal,Spelling correction (Concreet->Concrete) / trailing underscore removed,spelling fix,175
+security_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,438
+security_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,29
+security_quality,Very poor,Very Poor,Capitalization standardized,spelling/format fix,5
+tubewell_water_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,311
+tubewell_water_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,32
+tubewell_water_quality,Very poor,Very Poor,Capitalization standardized,spelling/format fix,17
+wall_material,Concreet / Brick,Concrete / Brick,Spelling correction (Concreet->Concrete) / trailing underscore removed,spelling fix,673
+wall_material,Tin / metal_,Tin / Metal,Spelling correction (Concreet->Concrete) / trailing underscore removed,spelling fix,38
+wasa_water_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,190
+wasa_water_quality,Very poor,Very Poor,Capitalization standardized,spelling/format fix,25
+wasa_water_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,22
+waste_disposal_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,32
+waste_disposal_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,26
+waste_disposal_quality,Very poor,Very Poor,Capitalization standardized,spelling/format fix,25
+wastewater_drainage_quality,Very good,Very Good,Capitalization standardized,spelling/format fix,32
+wastewater_drainage_quality,Very poor,Very Poor,Capitalization standardized,spelling/format fix,27
+wastewater_drainage_quality,Not available,Not Available,Capitalization standardized,spelling/format fix,13

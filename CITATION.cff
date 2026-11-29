@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article and this repository."
+title: "Dwelling, tenancy and neighbourhood: Correlates of tenants' intention to move in Khulna, Bangladesh"
+type: software
+authors:
+  - family-names: Biswas
+    given-names: Niloy
+  - family-names: Islam
+    given-names: Kazi Saiful
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-29"
+keywords:
+  - rental housing
+  - residential mobility
+  - intention to move
+  - Khulna
+  - Bangladesh
+  - cumulative logit
+preferred-citation:
+  type: article
+  title: "Dwelling, tenancy and neighbourhood: Correlates of tenants' intention to move in Khulna, Bangladesh"
+  authors:
+    - family-names: Biswas
+      given-names: Niloy
+    - family-names: Islam
+      given-names: Kazi Saiful
+  journal: "Habitat International"
+  status: submitted
+  # doi: "10.xxxx/xxxxx"  (add on publication)

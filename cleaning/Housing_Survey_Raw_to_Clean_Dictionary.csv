@@ -1,0 +1,89 @@
+original_column,clean_column,original_value,clean_value,transformation_type,notes,n_records_affected
+Floor_mate,floor_material,Concreet / Brick,Concrete / Brick,spelling_correction,,693
+Floor_mate,floor_material,Tin / metal_,Tin / Metal,spelling_correction,,9
+House_chan,house_changes_5yr,House_change_None,0,prefix_removed,,276
+House_chan,house_changes_5yr,House_change_1,1,prefix_removed,,251
+House_chan,house_changes_5yr,House_change_2,2,prefix_removed,,129
+House_chan,house_changes_5yr,House_change_3,3,prefix_removed,,43
+House_chan,house_changes_5yr,House_change_4,4,prefix_removed,,7
+House_chan,house_changes_5yr,House_change_5,5,prefix_removed,,3
+Professi_1,profession_member2,Non-govt / Semi-Govt. emp.,Non-government / Semi-government Employee,standardization,,52
+Professi_1,profession_member2,Self employed/ business,Self-employed / Business,standardization,,39
+Professi_1,profession_member2,Day labour/seasonal employee,Day Labour / Seasonal Employee,standardization,,30
+Professi_1,profession_member2,Govt. Emp.,Government Employee,standardization,,30
+Professi_1,profession_member2,Informal/small business,Informal / Small Business,standardization,,28
+Professi_2,profession_member3,Informal/small business,Informal / Small Business,standardization,,10
+Professi_2,profession_member3,Non-govt / Semi-Govt. emp.,Non-government / Semi-government Employee,standardization,,9
+Professi_2,profession_member3,Self employed/ business,Self-employed / Business,standardization,,6
+Professi_2,profession_member3,Day labour/seasonal employee,Day Labour / Seasonal Employee,standardization,,5
+Professi_2,profession_member3,Govt. Emp.,Government Employee,standardization,,2
+Professi_3,profession_member4,Govt. Emp.,Government Employee,standardization,,1
+Professi_3,profession_member4,Informal/small business,Informal / Small Business,standardization,,1
+Professi_3,profession_member4,Non-govt / Semi-Govt. emp.,Non-government / Semi-government Employee,standardization,,1
+Professi_3,profession_member4,Self employed/ business,Self-employed / Business,standardization,,1
+Profession,profession_head,Self employed/ business,Self-employed / Business,standardization,,201
+Profession,profession_head,Non-govt / Semi-Govt. emp.,Non-government / Semi-government Employee,standardization,,158
+Profession,profession_head,Govt. Emp.,Government Employee,standardization,,128
+Profession,profession_head,Day labour/seasonal employee,Day Labour / Seasonal Employee,standardization,,117
+Profession,profession_head,Informal/small business,Informal / Small Business,standardization,,82
+Roof_mater,roof_material,Concreet / Brick,Concrete / Brick,spelling_correction,,537
+Roof_mater,roof_material,Tin / metal_,Tin / Metal,spelling_correction,,175
+Toilet_qua,toilet_quality_english,Toilet_quality_Very_Good,Very Good,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,420
+Toilet_qua,toilet_quality_english,Toilet_quality_One_Toilet_share,One toilet shared by all members,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,113
+Toilet_qua,toilet_quality_english,Toilet_quality_Poor_ventilation,Poor ventilation,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,48
+Toilet_qua,toilet_quality_english,Less_specious,Less spacious,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,30
+Toilet_qua,toilet_quality_english,"Toilet_quality_Poor_ventilation,Less_specious",Poor ventilation; Less spacious,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,17
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Toilet_quality_Poor_ventilation",One toilet shared by all members; Poor ventilation,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,13
+Toilet_qua,toilet_quality_english,other,Other (see comment),multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,9
+Toilet_qua,toilet_quality_english,Toilet_quality_Toilet_Not_clean,Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,8
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Toilet_quality_Poor_ventilation,Less_specious",One toilet shared by all members; Poor ventilation; Less spacious,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,7
+Toilet_qua,toilet_quality_english,Poor_water_discharge_system,Poor water discharge system,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,6
+Toilet_qua,toilet_quality_english,"Toilet_quality_Very_Good,Toilet_quality_One_Toilet_share",Very Good; One toilet shared by all members,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,6
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Less_specious",One toilet shared by all members; Less spacious,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,5
+Toilet_qua,toilet_quality_english,"Toilet_quality_Poor_ventilation,Poor_water_discharge_system",Poor ventilation; Poor water discharge system,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,5
+Toilet_qua,toilet_quality_english,"Poor_water_discharge_system,Toilet_quality_Toilet_Not_clean",Poor water discharge system; Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,3
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Toilet_quality_Poor_ventilation,Less_specious,Poor_water_discharge_system,Toilet_quality_Toilet_Not_clean",One toilet shared by all members; Poor ventilation; Less spacious; Poor water discharge system; Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,3
+Toilet_qua,toilet_quality_english,"Toilet_quality_Poor_ventilation,Less_specious,Poor_water_discharge_system",Poor ventilation; Less spacious; Poor water discharge system,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,3
+Toilet_qua,toilet_quality_english,"Toilet_quality_Poor_ventilation,Toilet_quality_Toilet_Not_clean",Poor ventilation; Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,3
+Toilet_qua,toilet_quality_english,"Toilet_quality_Very_Good,Less_specious",Very Good; Less spacious,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,3
+Toilet_qua,toilet_quality_english,"Less_specious,Poor_water_discharge_system",Less spacious; Poor water discharge system,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,2
+Toilet_qua,toilet_quality_english,"Less_specious,Toilet_quality_Toilet_Not_clean",Less spacious; Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Toilet_quality_Poor_ventilation,Less_specious,Poor_water_discharge_system",One toilet shared by all members; Poor ventilation; Less spacious; Poor water discharge system,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Toilet_quality_Poor_ventilation,Poor_water_discharge_system",One toilet shared by all members; Poor ventilation; Poor water discharge system,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Toilet_quality_Poor_ventilation,Poor_water_discharge_system,Toilet_quality_Toilet_Not_clean",One toilet shared by all members; Poor ventilation; Poor water discharge system; Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Toilet_quality_Poor_ventilation,Toilet_quality_Toilet_Not_clean",One toilet shared by all members; Poor ventilation; Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,Toilet_quality_Toilet_Not_clean",One toilet shared by all members; Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Toilet_qua,toilet_quality_english,"Toilet_quality_One_Toilet_share,other",One toilet shared by all members; Other (see comment),multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Toilet_qua,toilet_quality_english,"Toilet_quality_Poor_ventilation,Less_specious,Poor_water_discharge_system,Toilet_quality_Toilet_Not_clean",Poor ventilation; Less spacious; Poor water discharge system; Not clean / difficult to maintain cleanliness,multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Toilet_qua,toilet_quality_english,"Toilet_quality_Poor_ventilation,other",Poor ventilation; Other (see comment),multi_select_decode,Multi-select toilet quality decoded into binary indicator columns toilet_quality_*,1
+Wall_mater,wall_material,Concreet / Brick,Concrete / Brick,spelling_correction,,673
+Wall_mater,wall_material,Tin / metal_,Tin / Metal,spelling_correction,,38
+approximat,building_age,Bld_age_More than 20 years,More than 20 years,prefix_removed,ArcGIS Survey123 choice-code prefix stripped; category unchanged,159
+approximat,building_age,Bld_age_6-10 years,6-10 years,prefix_removed,ArcGIS Survey123 choice-code prefix stripped; category unchanged,154
+approximat,building_age,Bld_age_11-15 years,11-15 years,prefix_removed,ArcGIS Survey123 choice-code prefix stripped; category unchanged,122
+approximat,building_age,Bld_age_16-20 years,16-20 years,prefix_removed,ArcGIS Survey123 choice-code prefix stripped; category unchanged,94
+approximat,building_age,Bld_age_Less than 5 years,Less than 5 years,prefix_removed,ArcGIS Survey123 choice-code prefix stripped; category unchanged,91
+being_a_re,house_satisfaction,Satisfaction_abt_house_Satisfie,Satisfied,recode,,282
+being_a_re,house_satisfaction,Satisfaction_abt_house_Dis-sati,Dissatisfied,recode,,79
+being_a_re,house_satisfaction,choice_5,Very Satisfied,recode,,8
+being_a_re,house_satisfaction,Very dis-satisfied,Severely Dissatisfied,recode,,1
+field_62,rent_satisfaction,Satistied,Satisfied,spelling_correction,,259
+field_62,rent_satisfaction,Severely dissatisfied,Severely Dissatisfied,spelling_correction,,2
+field_80,rent_increase_english,other,Other,multi_select_decode,Bangla multi-select decoded into binary indicator columns rent_increase_*,19
+floor_wher,floor_of_residence,House_floor_Ground floor,Ground floor,prefix_removed,,405
+floor_wher,floor_of_residence,House_floor_First,First,prefix_removed,,185
+floor_wher,floor_of_residence,House_floor_Second,Second,prefix_removed,,84
+floor_wher,floor_of_residence,House_floor_Third,Third,prefix_removed,,27
+floor_wher,floor_of_residence,House_floor_Fourth,Fourth,prefix_removed,,8
+floor_wher,floor_of_residence,House_floor_Fifth,Fifth,prefix_removed,,2
+floor_wher,floor_of_residence,House_floor_Sixth,Sixth,prefix_removed,,2
+how_long_a,residence_duration,cur_locat_more than 5 years,more than 5 years,prefix_removed,,213
+how_long_a,residence_duration,cur_locat_less than 2 years,less than 2 years,prefix_removed,,134
+how_long_a,residence_duration,cur_locat_Less than a year,Less than a year,prefix_removed,,115
+how_long_a,residence_duration,cur_locat_less than 3 years,less than 3 years,prefix_removed,,108
+how_long_a,residence_duration,cur_locat_less than 5 years,less than 5 years,prefix_removed,,78
+how_long_a,residence_duration,cur_locat_less than 4 years,less than 4 years,prefix_removed,,65
+where_does,owner_residence_location,Owner_live_Different floor-same,Different floor-same,prefix_removed,,355
+where_does,owner_residence_location,Owner_live_Not in the building,Not in the building,prefix_removed,,265
+where_does,owner_residence_location,Owner_live_I do not know,I do not know,prefix_removed,,46
+where_does,owner_residence_location,Owner_live_Same floor,Same floor,prefix_removed,,39

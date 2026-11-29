@@ -1,0 +1,19 @@
+{
+  "raw_rows": 713,
+  "raw_columns": 107,
+  "cleaned_rows": 713,
+  "cleaned_columns_categorical": 120,
+  "cleaned_columns_analysis": 220,
+  "exact_duplicate_raw_rows": 0,
+  "duplicate_globalid": 0,
+  "duplicate_respondent_groups_flagged": 1,
+  "phone_numbers_flagged_nonstandard": 9,
+  "phone_numbers_declined_zero": 207,
+  "floor_area_zero_flagged": 199,
+  "monthly_rent_suspiciously_low_flagged": 3,
+  "household_size_vs_memberfields_flagged": 12,
+  "ward_no_out_of_range_flagged": 0,
+  "manual_review_items_total": 5,
+  "cleaning_log_entries": 6960,
+  "raw_to_clean_dictionary_entries": 9351
+}
